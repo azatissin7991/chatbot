@@ -25,7 +25,7 @@ This is stage 1 of a larger project. Later stages add document search (RAG), eva
 1. Clone the repository and enter the folder:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/azatissin7991/chatbot.git
    cd chatbot
    ```
 
